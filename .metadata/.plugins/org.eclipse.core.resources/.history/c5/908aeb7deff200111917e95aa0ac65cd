@@ -1,0 +1,55 @@
+package com.student;
+
+import jakarta.servlet.ServletException;
+import jakarta.servlet.annotation.WebServlet;
+import jakarta.servlet.http.HttpServlet;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
+import java.io.IOException;
+import java.io.PrintWriter;
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.PreparedStatement;
+import java.sql.SQLException;
+
+
+@WebServlet("/Register")
+public class Register extends HttpServlet {
+	public void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+		String name=request.getParameter("name");
+		String email=request.getParameter("email");
+		int age = Integer.parseInt(request.getParameter("age"));
+		String gender=request.getParameter("gender");
+		String address=request.getParameter("address");
+		
+		try {
+			Class.forName("com.mysql.cj.jdbc.Driver");
+			String url="jdbc:mysql://localhost:3306/student_management_system";
+			String user="root";
+			String password="";
+			Connection connect=DriverManager.getConnection(url,user,password);
+			PreparedStatement ps = connect.prepareStatement("INSERT INTO students (name,email,age,gender,address) VALUES(?,?,?,?,?)");
+			ps.setString(1, name);
+			ps.setString(2, email);
+			ps.setInt(3, age);
+			ps.setString(4, gender);
+			ps.setString(5, address);
+			int rows=ps.executeUpdate();
+			PrintWriter writer = response.getWriter();
+			if (rows!=0) {
+				writer.println("<H1>Register Successfull!</H1>");
+			}
+			else {
+				writer.println("<H1>Register Failed!</H1>");
+			}
+		} catch (ClassNotFoundException e) {
+			e.printStackTrace();
+		} catch (SQLException e) {
+			e.printStackTrace();
+		}
+		
+		
+		
+	}
+
+}

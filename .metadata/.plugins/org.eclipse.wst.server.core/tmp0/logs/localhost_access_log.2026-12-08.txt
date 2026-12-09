@@ -1,0 +1,10 @@
+127.0.0.1 - - [08/Dec/2026:13:40:53 +0545] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [08/Dec/2026:13:40:53 +0545] "GET /StudentManagementSystem/ HTTP/1.1" 200 404
+0:0:0:0:0:0:0:1 - - [08/Dec/2026:13:40:53 +0545] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [08/Dec/2026:13:41:06 +0545] "POST /StudentManagementSystem/firstServlet HTTP/1.1" 200 68
+127.0.0.1 - - [08/Dec/2026:13:58:25 +0545] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [08/Dec/2026:13:58:31 +0545] "GET /StudentManagementSystem/ HTTP/1.1" 200 2886
+0:0:0:0:0:0:0:1 - - [08/Dec/2026:13:58:32 +0545] "GET /StudentManagementSystem/ HTTP/1.1" 304 -
+127.0.0.1 - - [08/Dec/2026:15:55:15 +0545] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [08/Dec/2026:15:55:16 +0545] "GET /StudentManagementSystem/ HTTP/1.1" 200 2882
+0:0:0:0:0:0:0:1 - - [08/Dec/2026:15:57:02 +0545] "POST /StudentManagementSystem/Register HTTP/1.1" 200 31

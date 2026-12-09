@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Web App</title>
+</head>
+<body>
+
+    <h1>Welcome to Student Management</h1>
+
+    <form action="./firstServlet" method="post">
+
+        Name:
+        <input type="text" name="fullname">
+
+        <br><br>
+
+        Email:
+        <input type="email" name="email">
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+</body>
+</html>

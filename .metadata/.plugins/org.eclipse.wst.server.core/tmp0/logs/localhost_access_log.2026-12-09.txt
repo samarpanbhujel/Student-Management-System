@@ -1,0 +1,14 @@
+127.0.0.1 - - [09/Dec/2026:18:24:50 +0545] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [09/Dec/2026:18:24:51 +0545] "GET /StudentManagementSystem/ HTTP/1.1" 200 2882
+0:0:0:0:0:0:0:1 - - [09/Dec/2026:18:25:42 +0545] "POST /StudentManagementSystem/Register HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [09/Dec/2026:18:25:42 +0545] "GET /StudentManagementSystem/Failure.jsp HTTP/1.1" 200 413
+0:0:0:0:0:0:0:1 - - [09/Dec/2026:18:26:21 +0545] "GET /StudentManagementSystem/index.jsp HTTP/1.1" 404 740
+127.0.0.1 - - [09/Dec/2026:18:28:15 +0545] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [09/Dec/2026:18:28:16 +0545] "GET /StudentManagementSystem/ HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [09/Dec/2026:18:28:49 +0545] "POST /StudentManagementSystem/Register HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [09/Dec/2026:18:28:49 +0545] "GET /StudentManagementSystem/Failure.jsp HTTP/1.1" 200 414
+127.0.0.1 - - [09/Dec/2026:18:39:56 +0545] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [09/Dec/2026:18:39:57 +0545] "GET /StudentManagementSystem/ HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [09/Dec/2026:18:40:40 +0545] "POST /StudentManagementSystem/Register HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [09/Dec/2026:18:40:40 +0545] "GET /StudentManagementSystem/Failure.jsp HTTP/1.1" 200 414
+0:0:0:0:0:0:0:1 - - [09/Dec/2026:18:40:50 +0545] "GET /StudentManagementSystem/index.html HTTP/1.1" 200 2882

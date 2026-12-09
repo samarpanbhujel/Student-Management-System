@@ -1,0 +1,56 @@
+package com.student;
+
+import java.sql.*;
+
+public class Model {
+	private String name;
+	private String email;
+	private int age;
+	private String gender;
+	private String address;
+	private PreparedStatement ps;
+	private Connection connect;
+	private String getName() {
+		return name;
+	}
+	private void setName(String name) {
+		this.name = name;
+	}
+	private String getEmail() {
+		return email;
+	}
+	private void setEmail(String email) {
+		this.email = email;
+	}
+	private int getAge() {
+		return age;
+	}
+	private void setAge(int age) {
+		this.age = age;
+	}
+	private String getGender() {
+		return gender;
+	}
+	private void setGender(String gender) {
+		this.gender = gender;
+	}
+	private String getAddress() {
+		return address;
+	}
+	private void setAddress(String address) {
+		this.address = address;
+	}
+
+	private int Register() {
+		try {
+			connect=JdbcUtill.getConnection();
+			String sql="INSERT INTO students (name,email,age,gender,address) VALUES(?,?,?,?,?)";
+			ps=connect.prepareStatement(sql);
+		} catch (SQLException e) {
+			e.printStackTrace();
+		}
+		
+		int rows = 0;
+		return rows;
+	}
+}
