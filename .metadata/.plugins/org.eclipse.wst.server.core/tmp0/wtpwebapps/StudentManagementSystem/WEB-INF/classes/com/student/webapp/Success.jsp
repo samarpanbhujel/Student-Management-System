@@ -19,8 +19,8 @@
 <body>
 
     <h1>Registration Successful!</h1>
-    <% String name =(String)session.getAttribute("name"); %>>
-    <p><%= name %>>, Your data has been submitted successfully.</p>
+    <% String name =(String)session.getAttribute("name"); %>
+    <p><%= name %>, Your data has been submitted successfully.</p>
 
     <a href="index.html">Go Back</a>
 

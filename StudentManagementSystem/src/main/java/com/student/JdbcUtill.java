@@ -12,7 +12,7 @@ public class JdbcUtill {
     }
 
     public static Connection getConnection() throws SQLException {
-        Connection connect =DriverManager.getConnection("jdbc:mysql://127.0.0.1:3306/jdbclearning","root","");
+        Connection connect =DriverManager.getConnection("jdbc:mysql://localhost:3306/student_management_system","root","");
         return connect;
     }
 
